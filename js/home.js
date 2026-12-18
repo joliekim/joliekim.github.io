@@ -126,7 +126,7 @@ document.querySelectorAll(".rainbow span").forEach((letter) => {
 
 // ---------- updates pagination ----------
 
-const UPDATES_PER_PAGE = 7;
+const UPDATES_PER_PAGE = 5;
 
 const updateList = document.getElementById("update-list");
 const updatePagination = document.getElementById("update-pagination");
@@ -158,4 +158,33 @@ if (updateList && updatePagination) {
     }
 
     showUpdatesPage(1);
+}
+
+// ---------- publications filter (all / first-author) ----------
+
+const pubList = document.querySelector(".pub-list");
+const pubFilterBtns = document.querySelectorAll(".pub-filter-btn");
+
+function filterPubs(mode) {
+    const items = Array.from(pubList.children);
+    let firstShown = null;
+    items.forEach((item) => {
+        const show = mode === "all" || item.hasAttribute("data-first-author");
+        item.hidden = !show;
+        item.classList.remove("first-shown");
+        if (show && !firstShown) firstShown = item;
+    });
+    if (firstShown) firstShown.classList.add("first-shown");
+    pubList.classList.toggle("filtered", mode !== "all");
+    pubFilterBtns.forEach((btn) => {
+        const active = btn.dataset.filter === mode;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", String(active));
+    });
+}
+
+if (pubList && pubFilterBtns.length) {
+    pubFilterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => filterPubs(btn.dataset.filter));
+    });
 }

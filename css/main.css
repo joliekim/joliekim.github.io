@@ -80,6 +80,10 @@ label {
     padding: 72px 24px 120px;
 }
 
+.page-wide {
+    max-width: 680px;
+}
+
 /* ---------- Header ---------- */
 
 .site-header {
@@ -420,6 +424,47 @@ label {
     margin-bottom: 20px;
 }
 
+.section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.section-head h2 {
+    margin-bottom: 0;
+}
+
+.pub-filter {
+    font-size: 13px;
+    color: #999999;
+}
+
+.pub-filter-btn {
+    font: inherit;
+    color: #999999;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: inherit;
+}
+
+.pub-filter-btn:hover {
+    color: #111111;
+}
+
+.pub-filter-btn.active {
+    color: #111111;
+    text-decoration: underline;
+    text-decoration-color: #ff4d8d;
+    text-underline-offset: 3px;
+}
+
+.pub-filter-sep {
+    margin: 0 6px;
+}
+
 .section .placeholder {
     color: #999999;
     font-size: 14px;
@@ -438,9 +483,14 @@ label {
     border-top: 1px solid #e5e5e5;
 }
 
-.pub-item:first-child {
+.pub-item:first-child,
+.pub-item.first-shown {
     border-top: none;
     padding-top: 0;
+}
+
+.pub-item[hidden] {
+    display: none;
 }
 
 .pub-year {
@@ -469,6 +519,11 @@ label {
     margin-bottom: 10px;
 }
 
+.pub-venue strong {
+    font-weight: 700;
+    color: #333333;
+}
+
 .pub-abstract {
     font-size: 13px;
     color: #666666;
@@ -483,6 +538,12 @@ label {
 
 .pub-links a {
     color: #111111;
+}
+
+.pub-note {
+    font-size: 12px;
+    color: #999999;
+    margin-bottom: 10px;
 }
 
 .pub-link-disabled {
