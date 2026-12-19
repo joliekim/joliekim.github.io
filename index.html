@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Heeji Jolie Kim - HCI Researcher at KAIST">
     <title>Heeji Jolie Kim</title>
-    <link rel="stylesheet" href="css/main.css?v=venue-bold-2026-12">
+    <link rel="stylesheet" href="css/main.css?v=play-about-2026-12">
     <link rel="icon" type="image/png" href="./image/favicon.png">
     <meta name="theme-color" content="#ffffff">
 </head>
@@ -14,7 +14,7 @@
         <header class="site-header">
             <div>
                 <h1><a href="./">Heeji Jolie Kim</a></h1>
-                <p class="role">HCI Researcher / Creative Tool Builder</p>
+                <p class="role">HCI Researcher / Creativity Support</p>
                 <p class="email"><a href="mailto:jolieheejikim@kaist.ac.kr">jolieheejikim@kaist.ac.kr</a></p>
             </div>
             <div class="header-icons">
@@ -38,7 +38,15 @@
                 <span class="lcd-osd" id="lcd-osd"></span>
             </div>
 
-            <a href="./about.html" class="about-pill">about me <span aria-hidden="true">&#10022;</span></a>
+            <!-- playback (▶) button on the camera opens the about page -->
+            <a href="./about.html" class="cam-hotspot hs-play" aria-label="About me"></a>
+            <a href="./about.html" class="play-callout" aria-hidden="true" tabindex="-1">
+                <svg class="play-callout-arrow" viewBox="0 0 92 32" aria-hidden="true">
+                    <path d="M90 17 C68 0, 32 16, 6 16" />
+                    <path d="M14.7 11 L6 16 L14.7 21" />
+                </svg>
+                <span class="play-callout-text">about me &#10022;</span>
+            </a>
 
             <!-- camera controls (positions match the buttons in the photo) -->
             <button type="button" class="cam-hotspot hs-w" id="btn-w" aria-label="Zoom out (W)"></button>
@@ -51,17 +59,19 @@
 
         <div class="film-tray" id="film-tray" aria-live="polite"></div>
 
-        <p class="camera-hint"><span>W/T</span> zooms &middot; <span>MENU</span> flips photos &middot; the round button snaps &#10022;</p>
+        <p class="camera-hint"><a href="./about.html" class="hint-play"><span>&#9654;</span> about me</a> &middot; <span>W/T</span> zooms &middot; <span>MENU</span> flips photos &middot; the round button snaps &#10022;</p>
 
         <section class="bio">
-            <p>I&rsquo;m an HCI researcher and a first-year PhD student in Industrial Design at <span class="org"><img src="./image/logos/kaist.png" alt="" class="org-logo">KAIST</span>, exploring physical&ndash;digital interaction in <a href="https://make.kaist.ac.kr/" target="_blank" rel="noreferrer" class="org"><img src="./image/logos/makelab.svg" alt="Make Lab" class="org-wordmark"></a> under Prof. Andrea Bianchi.</p>
-            <p>My research focuses on <span class="rainbow"><span>c</span><span>r</span><span>e</span><span>a</span><span>t</span><span>i</span><span>v</span><span>i</span><span>t</span><span>y</span></span> support: I design and build interactive systems that extend people's creative capacities. Recently, I have worked on scaffolding collaborative visual ideation processes, and authoring tools for creative expression with haptics.</p>
-            <p>Previously, I earned an MSc in Industrial Design at KAIST, and a B.S. in Culture &amp; Design Management at <span class="org"><img src="./image/logos/yonsei.png" alt="" class="org-logo">Yonsei University</span>. I have also worked across SaaS, Blockchain, and founded a F&B startup.</p>
+            <p>I&rsquo;m an HCI researcher and a first-year PhD student in Industrial Design at <span class="org"><img src="./image/logos/kaist.png" alt="" class="org-logo">KAIST</span>, working on physically empowering <span class="rainbow"><span>c</span><span>r</span><span>e</span><span>a</span><span>t</span><span>i</span><span>v</span><span>i</span><span>t</span><span>y</span></span> in <a href="https://make.kaist.ac.kr/" target="_blank" rel="noreferrer" class="org"><img src="./image/logos/makelab.svg" alt="Make Lab" class="org-wordmark"></a> under Prof. Andrea Bianchi.</p>
+            <p>My research focuses on tools that extend people&rsquo;s creative capacities. Lately, I&rsquo;ve focused on opening up exploration: bringing commenting from code to circuits in hardware prototyping<a href="./publications/breadcrumb.html" class="bio-spark" aria-label="Breadcrumb (CHI 2027)" title="Breadcrumb (CHI 2027)">&#10022;</a>, bringing sketching from design to haptics<a href="./publications/scribbl.html" class="bio-spark" aria-label="Scribbl (AsiaHaptics 2026)" title="Scribbl (AsiaHaptics 2026)">&#10022;</a>, and supporting divergence in group ideation<a href="./publications/atomix.html" class="bio-spark" aria-label="AtoMix (C&amp;C 2026)" title="AtoMix (C&amp;C 2026)">&#10022;</a>.</p>
+            <p>Previously, I earned an MSc in Industrial Design at KAIST, and a B.S. in Culture &amp; Design Management at <span class="org"><img src="./image/logos/yonsei.png" alt="" class="org-logo">Yonsei University</span>. I have also worked at software and blockchain companies, and founded an F&amp;B startup.</p>
         </section>
 
         <section class="section" id="updates">
             <h2>Updates</h2>
             <ul class="update-list" id="update-list">
+                <li><span class="update-date">Dec 2026</span> Two papers accepted at CHI 2027 (one as co-first author, one as co-author)!</li>
+                <li><span class="update-date">Nov 2026</span> Our pictorial on caring with inflatable giant robots is accepted at alt.HRI (HRI 2027)!</li>
                 <li><span class="update-date">Sep 2026</span> My paper on sketching haptics is accepted in AsiaHaptics 2026!</li>
                 <li><span class="update-date">Jul 2026</span> Presenting my paper at C&amp;C 2026 in London</li>
                 <li><span class="update-date">Jun 2026</span> Flying to Stockholm for a Workshop at KTH Royal Institute of Technology</li>
@@ -92,10 +102,11 @@
                 <li class="pub-item" data-first-author>
                     <span class="pub-year">2027</span>
                     <div class="pub-body">
-                        <p class="pub-title">&ldquo;I am the Link&rdquo;: Anchoring Annotations Across Hardware and Code for Situated Circuit Documentation and Exploration</p>
+                        <p class="pub-title"><a href="./publications/breadcrumb.html">&ldquo;I am the Link&rdquo;: Anchoring Annotations Across Hardware and Code for Situated Circuit Documentation and Exploration</a></p>
                         <p class="pub-authors">Haeri Kim*, <strong>Heeji Jolie Kim*</strong>, Sohyeon Yu, Raf Ramakers, Andrea Bianchi</p>
                         <p class="pub-venue"><strong>CHI &rsquo;27</strong>: ACM CHI Conference on Human Factors in Computing Systems</p>
                         <p class="pub-note">* Equal contribution</p>
+                        <p class="pub-abstract">Knowledge about physical-computing prototypes is often scattered across code comments, photos, labels, and memory. Breadcrumb pairs a code editor with an augmented breadboard that anchors annotations to both code regions and circuit locations, and commenting out annotated code electrically isolates the matching part of the circuit. In an exploratory study, participants used these annotations to document circuits for handoff, trace code-to-circuit links, and set circuit regions aside for testing.</p>
                         <p class="pub-links">
                             <span class="pub-link-disabled" title="Available after publication">DOI (coming soon)</span>
                         </p>
@@ -105,9 +116,10 @@
                 <li class="pub-item">
                     <span class="pub-year">2027</span>
                     <div class="pub-body">
-                        <p class="pub-title">Layered Body Maps: Tracing Somatic Experiences as Relational, Temporal, Situated and Multiplicitous</p>
+                        <p class="pub-title"><a href="./publications/layered-body-maps.html">Layered Body Maps: Tracing Somatic Experiences as Relational, Temporal, Situated and Multiplicitous</a></p>
                         <p class="pub-authors">Alice C Haynes, Andreas Lindegren, Guilherme Nunes de Vasconcelos, Ekaterina R. Stepanova, Mafalda Gamboa, <strong>Heeji Jolie Kim</strong>, Yuto Suzuki, Laia Turmo Vidal</p>
                         <p class="pub-venue"><strong>CHI &rsquo;27</strong>: ACM CHI Conference on Human Factors in Computing Systems</p>
+                        <p class="pub-abstract">Body mapping in HCI helps people articulate felt bodily experience, but usually within a single body at a single moment. We extend it through layering: overlaid translucent sheets that show how somatic experience unfolds over time, moves through space, and is shaped by other bodies, technologies, and environments. Across four design workshops, layering became a meaning-making process in its own right, documenting experience as relational, temporal, situated, and multiplicitous.</p>
                         <p class="pub-links">
                             <span class="pub-link-disabled" title="Available after publication">DOI (coming soon)</span>
                         </p>
@@ -117,10 +129,11 @@
                 <li class="pub-item">
                     <span class="pub-year">2027</span>
                     <div class="pub-body">
-                        <p class="pub-title">Agency as Care: Caring With and Through Inflatable Giant Robots</p>
-                        <p class="pub-authors">Ekaterina R. Stepanova, Alice C Haynes, Jakob Andersson*, <strong>Heeji Jolie Kim*</strong>, Min Jae Kim*, Louie S&oslash;s Meyer*, Richard Sewell*, Vasiliki Tsaknaki*, Laia Turmo Vidal, &Aring;sa Unander-Scharin, Katie Winkle, Steve Benford, Kristina H&ouml;&ouml;k</p>
+                        <p class="pub-title"><a href="./publications/agency-as-care.html">Agency as Care: Caring With and Through Inflatable Giant Robots</a></p>
+                        <p class="pub-authors">Ekaterina R. Stepanova*, Alice C Haynes*, Jakob Andersson&dagger;, <strong>Heeji Jolie Kim&dagger;</strong>, Min Jae Kim&dagger;, Louie S&oslash;s Meyer&dagger;, Richard Sewell&dagger;, Vasiliki Tsaknaki&dagger;, Laia Turmo Vidal, &Aring;sa Unander-Scharin, Katie Winkle, Steve Benford, Kristina H&ouml;&ouml;k</p>
                         <p class="pub-venue"><strong>alt.HRI</strong> at <strong>HRI 2027</strong>: ACM/IEEE International Conference on Human-Robot Interaction</p>
-                        <p class="pub-note">* Equal contribution</p>
+                        <p class="pub-note">* Equal contribution as first authors &middot; &dagger; Equal contribution</p>
+                        <p class="pub-abstract">Agency is a core question in HRI, where robots come into contact with human bodies. Through a 3-day soma design workshop with Air Giants, giant inflatable robots, our understanding of agency shifted from power and control toward care, negotiation, and coming together. Reflecting on three interaction prototypes from the workshop, we show how the robots&rsquo; full-body size and softness let people negotiate each other&rsquo;s boundaries and required close attunement to the person on or inside the robot.</p>
                         <p class="pub-links">
                             <span class="pub-link-disabled" title="Available after publication">DOI (coming soon)</span>
                         </p>
