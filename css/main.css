@@ -274,15 +274,6 @@ label {
     color: #ff4d8d;
 }
 
-.hint-play {
-    color: inherit;
-    text-decoration: none;
-}
-
-.hint-play:hover {
-    color: #ff4d8d;
-}
-
 @media (max-width: 560px) {
     .play-callout {
         display: none;

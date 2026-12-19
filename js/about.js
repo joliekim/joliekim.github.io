@@ -3,8 +3,7 @@ const FUN_FACTS = [
     "my name “Jolie” is from Angelina Jolie — my parents are fans \u{1F3AC}",
     "quadrilingual: English, Korean, Chinese, and Japanese \u{1F5E3}️",
     "winter sports person; snowboarding and figure skating ⛷️",
-    "i was regarded as someone who would least likely be in academia, but here I am \u{1F609}",
-    "my biggest spends recently have been on mechanical keyboards and perfume",
+    "my biggest spends recently have been on mechanical keyboards",
 ];
 
 let factIndex = 0;
