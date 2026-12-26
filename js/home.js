@@ -188,3 +188,15 @@ if (pubList && pubFilterBtns.length) {
         btn.addEventListener("click", () => filterPubs(btn.dataset.filter));
     });
 }
+
+// "exploration" in the bio: letters wander once when the word first comes into view
+const wanderWord = document.querySelector(".wander");
+if (wanderWord && "IntersectionObserver" in window) {
+    const wanderObs = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+            wanderObs.disconnect();
+            setTimeout(() => wanderWord.classList.add("play"), 600);
+        }
+    }, { threshold: 1 });
+    wanderObs.observe(wanderWord);
+}

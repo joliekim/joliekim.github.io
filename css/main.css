@@ -1044,6 +1044,10 @@ label {
         border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.bookclub-card + .bookclub-card {
+    margin-top: 12px;
+}
+
 .bookclub-card:hover {
     transform: translateY(-3px) rotate(-0.6deg);
     border-color: #ff4d8d;
@@ -1355,8 +1359,13 @@ label {
     display: inline-block;
 }
 
-.wander:hover span {
+.wander.play span {
     animation: wander 1.4s ease-in-out;
+}
+
+/* separate keyframe name so hover can replay after the load animation */
+.wander:hover span {
+    animation: wander-again 1.4s ease-in-out;
 }
 
 .wander span:nth-child(odd) { animation-delay: 0.05s; }
@@ -1367,6 +1376,12 @@ label {
     45% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); color: #00a79d; }
 }
 
+@keyframes wander-again {
+    0%, 100% { transform: none; color: inherit; }
+    45% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); color: #00a79d; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+    .wander.play span,
     .wander:hover span { animation: none; }
 }
